@@ -1,3 +1,13 @@
+<p align="center">
+  <img src="assets/banner.png" alt="Hamsa — Self-Hosted OSINT Intelligence Console" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Stack-TypeScript-0E131B?style=flat-square&logo=typescript&logoColor=white" alt="Stack: TypeScript" />
+  <img src="https://img.shields.io/badge/Domain-Authorized%20OSINT-38BDF8?style=flat-square" alt="Domain: Authorized OSINT" />
+  <img src="https://img.shields.io/github/license/aryarifki/Hamsa?style=flat-square" alt="License" />
+</p>
+
 # Hamsa — OSINT Intelligence Console
 
 **Self-hosted investigative workspace for authorized OSINT.** Phone metadata, IP attribution, email exposure, username presence and public-channel monitoring — bound to a case file, metered by credits, and recorded in an append-only audit log. It also monitors the cameras you own and the devices whose owners consented to share their position.

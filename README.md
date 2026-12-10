@@ -27,6 +27,29 @@
 
 ---
 
+## Table of Contents
+
+<details>
+<summary><strong>Expand Table of Contents</strong></summary>
+
+- [What this is](#what-this-is)
+- [Capability parity](#capability-parity)
+- [Feature matrix](#feature-matrix)
+- [Quick start](#quick-start)
+- [Configuration](#configuration)
+- [Cameras (own assets)](#cameras-own-assets)
+- [Lab devices (consent-based tracking)](#lab-devices-consent-based-tracking)
+- [Scheduler](#scheduler)
+- [How a lookup runs](#how-a-lookup-runs)
+- [API](#api)
+- [Architecture](#architecture)
+- [Testing](#testing)
+- [Security posture](#security-posture)
+- [Legal](#legal)
+- [License](#license)
+
+</details>
+
 ## What this is
 
 Hamsa is a **complete, original implementation** of an OSINT console: an operator signs in, opens a case, runs lookups, attaches evidence, exports a dossier. Every action is attributed, priced where a lookup runs, and logged.
@@ -392,3 +415,7 @@ This project is independent and unaffiliated with any commercial OSINT service. 
 ## License
 
 MIT © 2026 aryarifki — see [LICENSE](LICENSE).
+
+---
+
+<p align="center">Maintained by <a href="https://github.com/aryarifki">Arya Rifki</a> · <a href="https://avenia.my.id">avenia.my.id</a></p>
